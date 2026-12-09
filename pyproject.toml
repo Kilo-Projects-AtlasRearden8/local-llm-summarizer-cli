@@ -1,0 +1,11 @@
+[project]
+name = "local-llm-summarizer"
+version = "0.1.0"
+description = "Local-first CLI that summarizes local documents through a configurable OpenAI-compatible endpoint (default Ollama)."
+requires-python = ">=3.9"
+
+[project.scripts]
+summarize = "summarizer:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
